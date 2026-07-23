@@ -458,30 +458,6 @@ section {
     color: #888;
 }
 
-/* Responsividade */
-@media (max-width: 768px) {
-    .hero-content, .about-content, .contact-content {
-        flex-direction: column;
-    }
-    .btn-outline {
-        margin-left: 0;
-        margin-top: 1rem;
-    }
-}
-
-/* Alinhamento da Logo e Texto no Nav Header */
-.nav-logo {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-}
-
-.logo-brand {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem; /* Espaçamento entre a imagem da logo e o texto "MarinDev" */
-}
-
 /* Imagem da Logo Redonda no Cabeçalho */
 .nav-logo-img {
     width: 42px;
@@ -495,4 +471,31 @@ section {
 /* Efeito ao passar o mouse na logo */
 .logo-brand:hover .nav-logo-img {
     transform: scale(1.08) rotate(5deg);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero-content, .about-content, .contact-content {
+        flex-direction: column;
+    }
+    .btn-outline {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+    .nav-logo {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+    .nav-logo-img {
+        display: none;
+    }
+    .logo-brand {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem; /* Espaçamento entre a imagem da logo e o texto "MarinDev" */
+    }
+    .display-none-media {
+        display: none;
+    }
 }
