@@ -186,8 +186,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 8. Envio do Formulário de Contato
     if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
+        contactForm.addEventListener('submit', () => {
+        // O formulário será enviado normalmente para o FormSubmit
+        console.log('Enviando formulário via FormSubmit...');
+    });
+}
 
             const name = document.getElementById('name').value;
             const phone = document.getElementById('phone').value;
@@ -199,9 +202,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 contactForm.reset();
             }
         });
-    }
+    
 
     // Mensagens no Console
     console.log('%c🚀 MarinDev - Conectando Ideias ao Digital', 'color: #c49a6c; font-size: 16px; font-weight: bold;');
     console.log('%cDesenvolvido por Kyllane Marin', 'color: #ffffff; background-color: #121212; padding: 4px 8px; border-radius: 4px;');
-});
+;

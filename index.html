@@ -11,11 +11,15 @@
 </head>
 <body>
     <!-- Header -->
+<!-- Header -->
     <header class="header" id="header">
         <div class="container">
             <nav class="nav">
                 <div class="nav-logo">
-                    <h2>MarinDev</h2>
+                    <div class="logo-brand">
+                        <img src="./assets/logo-marin-dev-completa.png" alt="MarinDev Logo" class="nav-logo-img">
+                        <h2>MarinDev</h2>
+                    </div>
                     <span>Desenvolvimento web e Inteligência Artificial para empresas que querem crescer.</span>
                 </div>
                 <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
@@ -166,7 +170,7 @@
                 <!-- Agentes de IA -->
                 <div class="service-card">
                     <div class="service-image">
-                        <img src="https://images.unsplash.com/photo-1677442136019-21780efad99a?w=600&q=80" alt="Agentes de Inteligência Artificial">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80" alt="Agentes de Inteligência Artificial">
                     </div>
                     <div class="service-content">
                         <div class="service-icon">
@@ -242,26 +246,30 @@
                     </div>
                 </div>
 
-                <!-- Formulário de Contato -->
-                <form class="contact-form" action="#" method="POST">
-                    <div class="form-group">
-                        <label for="name">Nome completo</label>
-                        <input type="text" id="name" name="name" placeholder="Digite seu nome" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="phone">Telefone</label>
-                        <input type="tel" id="phone" name="phone" placeholder="(XX) XXXXX-XXXX" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" placeholder="seuemail@empresa.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="solution">O que você busca de solução para sua empresa?</label>
-                        <textarea id="solution" name="solution" rows="4" placeholder="Descreva o que sua empresa precisa (Ex: Landing page, agente de IA, site institucional...)" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
-                </form>
+             <form class="contact-form" action="https://formsubmit.co/marindevsupport@gmail.com" method="POST">
+    
+                <!-- Configurações do FormSubmit -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="Novo Orçamento - MarinDev">
+
+    <div class="form-group">
+        <label for="name">Nome completo</label>
+        <input type="text" id="name" name="name" placeholder="Digite seu nome" required>
+    </div>
+    <div class="form-group">
+        <label for="phone">Telefone</label>
+        <input type="tel" id="phone" name="phone" placeholder="(XX) XXXXX-XXXX" required>
+    </div>
+    <div class="form-group">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seuemail@empresa.com" required>
+    </div>
+    <div class="form-group">
+        <label for="solution">O que você busca de solução para sua empresa?</label>
+        <textarea id="solution" name="solution" rows="4" placeholder="Descreva o que sua empresa precisa..." required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+</form>
 
             </div>
         </div>
@@ -292,6 +300,11 @@
                         <li>
                             <i class="fas fa-phone"></i>
                             <span>(21) 97727-3988</span>
+                        </li>                <form class="contact-form" action="https://formsubmit.co/marindevsupport@gmail.com" method="POST">
+
+                          <li>
+                            <i class="fas fa-phone"></i>
+                            <span>marindevsupport@gmail.com</span>
                         </li>
                     </ul>
                 </div>
