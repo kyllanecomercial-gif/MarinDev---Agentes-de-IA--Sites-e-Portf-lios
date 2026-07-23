@@ -458,16 +458,6 @@ section {
     color: #888;
 }
 
-/* Imagem da Logo Redonda no Cabeçalho */
-.nav-logo-img {
-    width: 42px;
-    height: 42px;
-    border-radius: 50%; /* Torna a imagem perfeitamente redonda */
-    object-fit: cover;
-    border: 2px solid var(--accent-color, #c49a6c); /* Borda decorativa (opcional) */
-    transition: transform 0.3s ease;
-}
-
 /* Efeito ao passar o mouse na logo */
 .logo-brand:hover .nav-logo-img {
     transform: scale(1.08) rotate(5deg);
@@ -487,15 +477,9 @@ section {
         flex-direction: column;
         gap: 0.25rem;
     }
-    .nav-logo-img {
-        display: none;
-    }
     .logo-brand {
         display: flex;
         align-items: center;
         gap: 0.75rem; /* Espaçamento entre a imagem da logo e o texto "MarinDev" */
-    }
-    .display-none-media {
-        display: none;
     }
 }
